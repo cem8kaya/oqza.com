@@ -1,0 +1,6 @@
+# GitHub Pages: keep build sources out of the published site.
+exclude:
+  - build.py
+  - content.py
+  - README.md
+  - __pycache__
